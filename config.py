@@ -1,5 +1,5 @@
 FEATURE_FLAGS = {
-    "MULTI_LANGUAGE": False,
-    "LOGGING": False,
+    "MULTI_LANGUAGE": True,
+    "LOGGING": True,
     "USER_INPUT": True,
 }
